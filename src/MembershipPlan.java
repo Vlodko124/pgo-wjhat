@@ -38,7 +38,7 @@ public abstract class MembershipPlan implements Billable {
 
     @Override
     public double calculateMonthlyGrossPrice() {
-        return calculateMonthlyNetPrice() * 1.23; // Assuming 23% VAT
+        return calculateMonthlyNetPrice() * 1.23;
     }
 
     public double calculateTotalNetPrice() {
